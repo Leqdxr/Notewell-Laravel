@@ -36,7 +36,6 @@ export default function Notes({ user, onLogout }) {
     return () => {
       cancelled = true
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   async function withAuthCheck(action) {
